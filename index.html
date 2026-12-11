@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Indica que la página está escrita en español -->
+    <meta charset="UTF-8">
+
+    <!-- Hace que la página se adapte a celulares y computadoras -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Es el nombre que aparece en la pestaña del navegador -->
+    <title>AULA CONTROL</title>
+
+    <!-- Conecta este archivo HTML con el archivo de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Esta es la parte de arriba, donde aparece el nombre de la página -->
+    <header>
+        <h1>💻 AULA CONTROL</h1>
+        <p>Sistema de gestión del laboratorio informático</p>
+    </header>
+
+    <!-- Este es el menú para ir a las diferentes partes de la página -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#usuarios">Usuarios</a>
+        <a href="#equipos">Computadoras</a>
+        <a href="#registro">Registro de uso</a>
+        <a href="#incidentes">Incidentes</a>
+    </nav>
+
+    <!-- Esta parte da la bienvenida y explica para qué sirve el sistema -->
+    <section id="inicio" class="principal">
+        <h2>Bienvenidos a AULA CONTROL</h2>
+
+        <p>
+            Una herramienta diseñada para organizar y controlar
+            el uso de las computadoras del laboratorio escolar.
+        </p>
+
+        <!-- Este botón lleva directamente a la lista de computadoras -->
+        <a class="boton" href="#equipos">Ver computadoras</a>
+    </section>
+
+    <!-- Acá se encuentran todas las secciones principales de la página -->
+    <main>
+
+        <!-- Esta parte sirve para ingresar los datos de alumnos y docentes -->
+        <section id="usuarios" class="tarjeta">
+            <h2>👥 Registro de usuarios</h2>
+
+            <form>
+                <label>Nombre y apellido</label>
+                <input type="text" placeholder="Ingresar nombre">
+
+                <label>Curso</label>
+                <input type="text" placeholder="Ingresar curso">
+
+                <label>Tipo de usuario</label>
+                <select>
+                    <option>Alumno</option>
+                    <option>Docente</option>
+                    <option>Administrador</option>
+                </select>
+
+                <button type="button">Registrar usuario</button>
+            </form>
+        </section>
+
+        <!-- Esta parte muestra las computadoras que tiene el laboratorio -->
+        <section id="equipos" class="tarjeta">
+            <h2>🖥️ Inventario de computadoras</h2>
+
+            <!-- Esta tabla muestra el nombre, la ubicación y el estado de cada equipo -->
+            <table>
+                <tr>
+                    <th>Equipo</th>
+                    <th>Ubicación</th>
+                    <th>Estado</th>
+                </tr>
+
+                <!-- Estos son algunos ejemplos de computadoras registradas -->
+                <tr>
+                    <td>PC 01</td>
+                    <td>Laboratorio</td>
+                    <td class="disponible">Disponible</td>
+                </tr>
+
+                <tr>
+                    <td>PC 02</td>
+                    <td>Laboratorio</td>
+                    <td class="ocupado">En uso</td>
+                </tr>
+
+                <tr>
+                    <td>PC 03</td>
+                    <td>Laboratorio</td>
+                    <td class="mantenimiento">Mantenimiento</td>
+                </tr>
+
+                <tr>
+                    <td>PC 04</td>
+                    <td>Laboratorio</td>
+                    <td class="disponible">Disponible</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Esta parte sirve para anotar quién usa una computadora y en qué horario -->
+        <section id="registro" class="tarjeta">
+            <h2>📋 Registro de uso</h2>
+
+            <form>
+                <label>Nombre del usuario</label>
+                <input type="text" placeholder="Nombre del alumno">
+
+                <label>Computadora utilizada</label>
+                <select>
+                    <option>PC 01</option>
+                    <option>PC 02</option>
+                    <option>PC 03</option>
+                    <option>PC 04</option>
+                </select>
+
+                <label>Fecha</label>
+                <input type="date">
+
+                <label>Hora de ingreso</label>
+                <input type="time">
+
+                <label>Hora de salida</label>
+                <input type="time">
+
+                <button type="button">Registrar uso</button>
+            </form>
+        </section>
+
+        <!-- Esta parte sirve para avisar si alguna computadora tiene un problema -->
+        <section id="incidentes" class="tarjeta">
+            <h2>🔧 Incidentes técnicos</h2>
+
+            <form>
+                <label>Computadora afectada</label>
+                <input type="text" placeholder="Ejemplo: PC 02">
+
+                <label>Descripción del problema</label>
+                <textarea placeholder="Describir el inconveniente"></textarea>
+
+                <label>Fecha del incidente</label>
+                <input type="date">
+
+                <button type="button">Registrar incidente</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Esta es la parte final, donde aparece el nombre del sistema -->
+    <footer>
+        <p>AULA CONTROL © 2026</p>
+        <p>Gestión y organización del laboratorio informático</p>
+    </footer>
+
+</body>
+</html>

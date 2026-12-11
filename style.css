@@ -1,0 +1,202 @@
+/* Saca los espacios que vienen por defecto y ordena los elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Hace que al tocar una opción del menú la página baje suavemente */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Cambia el fondo, la letra y el color de los textos de toda la página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #effafa;
+    color: #315454;
+}
+
+/* Es la parte de arriba donde aparece el nombre AULA CONTROL */
+header {
+    background: linear-gradient(120deg, #8bd8e8, #9be5c1);
+    text-align: center;
+    padding: 35px 15px;
+    color: #205453;
+}
+
+/* Cambia el tamaño del título principal */
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Es la barra del menú donde están las opciones para moverse por la página */
+nav {
+    background-color: #318f88;
+    padding: 16px;
+    text-align: center;
+}
+
+/* Cambia el color y la forma de los nombres del menú */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* Cambia el color de las opciones cuando pasamos el mouse */
+nav a:hover {
+    color: #c8f5e3;
+}
+
+/* Es la parte de bienvenida que aparece al entrar a la página */
+.principal {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #d9f3ef;
+}
+
+/* Cambia el color y el espacio del título de bienvenida */
+.principal h2 {
+    color: #278c84;
+    margin-bottom: 15px;
+}
+
+/* Ordena el texto que aparece debajo del título */
+.principal p {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* Le da color y forma al botón de ver computadoras */
+.boton {
+    display: inline-block;
+    background-color: #319e91;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Ordena todas las partes principales de la página */
+main {
+    width: 90%;
+    max-width: 950px;
+    margin: 30px auto;
+}
+
+/* Le da fondo blanco y forma a cada recuadro de la página */
+.tarjeta {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px #c8e4df;
+}
+
+/* Cambia el color de los títulos de cada sección */
+.tarjeta h2 {
+    color: #278c84;
+    margin-bottom: 20px;
+}
+
+/* Ordena los nombres que aparecen arriba de los espacios para escribir */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Da forma a los espacios donde se escriben o eligen los datos */
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #b5dcd6;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+/* Hace más grande el espacio para escribir los problemas de las computadoras */
+textarea {
+    min-height: 100px;
+}
+
+/* Cambia el color y la forma de los botones */
+button {
+    background-color: #319e91;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Ordena la tabla donde aparecen las computadoras */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Da espacio a los datos de la tabla y los separa */
+th, td {
+    padding: 13px;
+    border-bottom: 1px solid #dcece8;
+    text-align: left;
+}
+
+/* Le pone un fondo diferente a los títulos de la tabla */
+th {
+    background-color: #d9f3ef;
+}
+
+/* Pone en verde las computadoras que están disponibles */
+.disponible {
+    color: #218b55;
+    font-weight: bold;
+}
+
+/* Pone en naranja las computadoras que están en uso */
+.ocupado {
+    color: #d18a24;
+    font-weight: bold;
+}
+
+/* Pone en rojo las computadoras que necesitan reparación */
+.mantenimiento {
+    color: #ce5555;
+    font-weight: bold;
+}
+
+/* Es la parte de abajo de la página donde aparece la información final */
+footer {
+    background-color: #318f88;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* Hace que la página se vea bien cuando la abrimos desde un celular */
+@media (max-width: 600px) {
+
+    /* Acomoda las opciones del menú para que no se amontonen */
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    /* Hace que las secciones ocupen mejor el espacio del celular */
+    main {
+        width: 94%;
+    }
+
+    /* Ajusta los recuadros para que entren mejor en pantallas pequeñas */
+    .tarjeta {
+        padding: 16px;
+        overflow-x: auto;
+    }
+}
